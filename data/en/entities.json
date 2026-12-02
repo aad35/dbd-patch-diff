@@ -1,4 +1,85 @@
 {
+ "Best Gift Ever": {
+  "cat": "perk",
+  "role": "survivor",
+  "alt": "最高の贈り物",
+  "history": [
+   {
+    "id": "10.3.1",
+    "version": "10.3.1",
+    "date": "2026-12-01",
+    "type": "new",
+    "diffs": [
+     {
+      "text": "At the start of the trial, you earn 4/5/6 Tokens",
+      "after": null,
+      "before": null,
+      "isNew": true,
+      "type": "new"
+     },
+     {
+      "text": "The first time you drop an Item of each type, spend 1 Token, then the dropped item is consumed. Then, based on the item type:",
+      "after": null,
+      "before": null,
+      "isNew": true,
+      "type": "new"
+     },
+     {
+      "text": "Flashlight - Whenever you pallet-stun the Killer, they are also blinded for 2s. (was \"whenever you stun the Killer\")",
+      "after": null,
+      "before": null,
+      "isNew": true,
+      "type": "new"
+     },
+     {
+      "text": "Fog Vial - Whenever you fast-vault, for 5s, your scratch marks disappear 50% faster",
+      "after": null,
+      "before": null,
+      "isNew": true,
+      "type": "new"
+     },
+     {
+      "text": "Key - You gain +1 rummage on each chest",
+      "after": null,
+      "before": null,
+      "isNew": true,
+      "type": "new"
+     },
+     {
+      "text": "Map - Auras you see for a duration last +1s",
+      "after": null,
+      "before": null,
+      "isNew": true,
+      "type": "new"
+     },
+     {
+      "text": "Medkit - While healing another Survivor, you also gain healing progress at 25% speed",
+      "after": null,
+      "before": null,
+      "isNew": true,
+      "type": "new"
+     },
+     {
+      "text": "Toolbox - You see the Auras of the 3 Generators closest to each other",
+      "after": null,
+      "before": null,
+      "isNew": true,
+      "type": "new"
+     }
+    ]
+   }
+  ],
+  "current": [
+   "At the start of the trial, you earn 4/5/6 Tokens",
+   "The first time you drop an Item of each type, spend 1 Token, then the dropped item is consumed. Then, based on the item type:",
+   "Flashlight - Whenever you pallet-stun the Killer, they are also blinded for 2s.",
+   "Fog Vial - Whenever you fast-vault, for 5s, your scratch marks disappear 50% faster",
+   "Key - You gain +1 rummage on each chest",
+   "Map - Auras you see for a duration last +1s",
+   "Medkit - While healing another Survivor, you also gain healing progress at 25% speed",
+   "Toolbox - You see the Auras of the 3 Generators closest to each other"
+  ]
+ },
  "Dark Sense": {
   "cat": "perk",
   "role": "survivor",
