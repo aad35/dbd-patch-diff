@@ -1,0 +1,142 @@
+{
+ "id": "10.3.2",
+ "version": "10.3.2",
+ "kind": "release",
+ "title": "10.3.2 | Bugfix Patch",
+ "date": "2026-12-08",
+ "url": "https://store.steampowered.com/news/app/381210/view/692027738464192952?l=english",
+ "changes": [
+  {
+   "entity": "The Terrifier",
+   "cat": "killer",
+   "section": "Killer Updates",
+   "type": "change",
+   "diffs": [
+    {
+     "text": "Reduced Bag of Toys cooldown to 8s",
+     "after": null,
+     "before": "10s",
+     "isNew": false,
+     "type": "buff"
+    },
+    {
+     "text": "Reduced the maximum Deadliness cap for Toys to 5 points",
+     "after": null,
+     "before": "6 points",
+     "isNew": false,
+     "type": "nerf"
+    },
+    {
+     "text": "Reduced the cooldown reduction effect of the Duct Tape addon to 3s",
+     "after": null,
+     "before": "4s",
+     "isNew": false,
+     "type": "nerf"
+    }
+   ],
+   "lines": [
+    "Reduced Bag of Toys cooldown to 8s. (was 10s)",
+    "Reduced the maximum Deadliness cap for Toys to 5 points. (was 6 points)",
+    "Endurance now protects Survivors from damage but no longer prevents Torture. The most recently applied Torture effect will still afflict the Survivor",
+    "Flail can now hit multiple Survivors and obstructions doesn't end the swing",
+    "Reduced the cooldown reduction effect of the Duct Tape addon to 3s. (was 4s)"
+   ]
+  },
+  {
+   "entity": "Bone Chill Event",
+   "cat": "system",
+   "section": "Bone Chill Event",
+   "type": "change",
+   "diffs": [
+    {
+     "text": "The Bone Chill in-game event is live NOW and will run until January 5, 2027 at 11:00 AM ET",
+     "after": null,
+     "before": null,
+     "isNew": false,
+     "type": "change"
+    }
+   ],
+   "lines": [
+    "The Bone Chill in-game event is live NOW and will run until January 5, 2027 at 11:00 AM ET"
+   ]
+  },
+  {
+   "entity": "Chaos Shuffle Modifier",
+   "cat": "system",
+   "section": "Chaos Shuffle Modifier",
+   "type": "buff",
+   "diffs": [
+    {
+     "text": "Chaos shuffle is returning! The event will be live from January 12 to 19, 2027",
+     "after": "19",
+     "before": "12",
+     "isNew": false,
+     "type": "buff"
+    }
+   ],
+   "lines": [
+    "Chaos shuffle is returning! The event will be live from January 12 to 19, 2027"
+   ]
+  }
+ ],
+ "fixes": [
+  {
+   "group": "Audio",
+   "items": [
+    "Fixed an issue where the Basic Attack's tap sound effect could still be heard while The Terrifier's power was on cooldown.",
+    "Fixed an issue where a specific sound effect was missing when a Killer interrupted a Survivor during a vault or found them in a locker.",
+    "Fixed an issue where Survivor grunts overlapped when removing a reverse bear trap.",
+    "Fixed an issue where Survivor grunts overlapped when failing skill checks in a Cage of Atonement or Cage of Corruption.",
+    "Fixed an issue where Survivor grunts overlapped when stunning a Killer with the Power Struggle perk.",
+    "Fixed an issue where Survivor grunts overlapped each other during wiggle skill checks.",
+    "Fixed an issue where The Animatronic had no mechanical sound effects when moving his joints during hooking and when using doors."
+   ]
+  },
+  {
+   "group": "Bots",
+   "items": [
+    "Fixed an issue where Survivor Bots couldn’t vault a window on the Vat Room tile of The Game map."
+   ]
+  },
+  {
+   "group": "Characters",
+   "items": [
+    "Fixed an issue where The Dark Lord's camera view clips within the Killer's body during multiple interactions.",
+    "Fixed an issue where Mikaela's 'Chills and Thrills' legs and 'Violet Off-Shoulder Top' torso have a visible seam when equipped together.",
+    "Fixed an issue where the camera could get stuck inside The Good Guy's head during certain camera transitions.",
+    "Fixed an issue with The Knight’s Iridescent Company Banner add-on, where the Entity blocking the exit disappeared when a Guard hit a Survivor.",
+    "Fixed an issue where The Terrifier's Blackened Heart add-on prevented the raise of the maximum Deadliness requirement when a Toy attained max Deadliness with the add-on.",
+    "Fixed an issue where The Terrifier's Flail at max Deadliness could bypass Dead Hard on Tortured Survivors.",
+    "Fixed an issue where The Terrifier's Jonathan's Skull add-on would sometimes give 2 tokens if a healthy Survivor was damaged by a Toy.",
+    "Fixed an issue where The Terrifier did not consistently get chase emblem points when damaging Survivors with his power.",
+    "Fixed an issue where the basic hit score event was missing when damaging Survivors with specific Killer powers."
+   ]
+  },
+  {
+   "group": "Environment/Maps",
+   "items": [
+    "Fixed an issue in Hartshorne Mall where Killers could land on top of walls in the lower section of the Atrium",
+    "Fixed an issue in the MacMillan Estate Realm where a hooked Survivor near the unique tree would block the path of players.",
+    "Fixed an issue in Gas Heaven where The Nurse could Blink on top of a shed adjacent to the gas station."
+   ]
+  },
+  {
+   "group": "Perks",
+   "items": [
+    "Fixed an issue where The Terrifier's Bag of Toys did not trigger Hex: The Third Seal.",
+    "Fixed an issue that allowed instantaneous vaults when using Windows of Opportunity."
+   ]
+  },
+  {
+   "group": "UI",
+   "items": [
+    "Fixed an issue where the Trial result text only appeared for a fraction of a second and the Tally screen popped in without proper animation.",
+    "Fixed an issue where the Tally screen displayed the wrong Bloodpoints amounts.",
+    "Fixed an issue where the emblem progress bar would be displayed as gray in the Tally screen.",
+    "Fixed an issue with the transition animation when navigating to the emblem page in the Tally screen.",
+    "Fixed an issue where the Free Gift popup in the Store had to be closed twice.",
+    "Fixed an issue where the Bloodweb would become unresponsive after interacting with the center node under specific conditions."
+   ]
+  }
+ ]
+}

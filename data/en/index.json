@@ -1,6 +1,21 @@
 {
- "updatedAt": "2026-12-01T16:03:30.000Z",
+ "updatedAt": "2026-12-08T16:00:46.000Z",
  "patches": [
+  {
+   "id": "10.3.2",
+   "version": "10.3.2",
+   "kind": "release",
+   "title": "10.3.2 | Bugfix Patch",
+   "date": "2026-12-08",
+   "url": "https://store.steampowered.com/news/app/381210/view/692027738464192952?l=english",
+   "counts": {
+    "buff": 1,
+    "nerf": 0,
+    "change": 2,
+    "new": 0,
+    "fix": 28
+   }
+  },
   {
    "id": "10.3.1",
    "version": "10.3.1",
